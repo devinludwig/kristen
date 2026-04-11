@@ -109,11 +109,11 @@
               <img src="img/To Slow in Action.jpeg" alt="To Slow in Action" data-title="To Slow in Action" data-medium="Acrylic on Canvas" data-date="2026" data-status="Private Collection">
             </div>
           </div>
-          <div class="carousel-item">
+          <!-- <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/Torch Songs.jpeg" alt="Torch Songs" data-title="Torch Songs" data-medium="Acrylic on Canvas" data-date="2026" data-status="Stumptown, Courtesy of Lobster Club Gallery" data-status-url="https://lobsterclubgallery.com/artists/111-kristen-diederich/works/">
             </div>
-          </div>
+          </div> -->
           <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/What is Love in this Contract.jpeg" alt="What is Love in this Contract" data-title="What is Love in this Contract" data-medium="Acrylic on Canvas" data-date="2026" data-status="Private Collection">
@@ -159,11 +159,11 @@
               <img src="img/IMG_0102 (1).jpeg" alt="Cradled Wings Left to Pasture" data-title="Cradled Wings Left to Pasture" data-medium="Acrylic on canvas" data-date="2025" data-status="Carver Hill Gallery">
             </div>
           </div>
-          <div class="carousel-item">
+          <!-- <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/FullSizeRender_VSCO.jpg" alt="Continuing to Swim" data-title="Continuing to Swim" data-medium="Acrylic on canvas" data-date="2024" data-status="Private Collection">
             </div>
-          </div>
+          </div> -->
           <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/IMG_1108.jpg" alt="More than a Reaction to Air" data-title="More than a Reaction to Air" data-medium="Acrylic on canvas" data-date="2024" data-status="Oregon State University, Courtesy of Lobster Club" data-status-url="https://lobsterclubgallery.com/artists/111-kristen-diederich/works/">
@@ -179,16 +179,16 @@
               <img src="img/IMG_2015.jpg" alt="Untitled" data-title="Untitled" data-medium="Acrylic on canvas" data-date="2024" data-status="Studio Collection">
             </div>
           </div>
-          <div class="carousel-item">
+          <!-- <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/melting-crown.jpg" alt="Angels Pool Their Tips at Night" data-title="Angels Pool Their Tips at Night" data-medium="Chefas Projects" data-date="2024" data-status="">
             </div>
-          </div>
-          <div class="carousel-item">
+          </div> -->
+          <!-- <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/photo1.jpg" alt="They Said No Dancing" data-title="They Said No Dancing" data-medium="after/time Collective" data-date="2024" data-status="">
             </div>
-          </div>
+          </div> -->
           <!-- <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/photo12.jpg" alt="Third slide" data-title="photo12" data-medium="Acrylic on canvas" data-date="2025">
@@ -209,11 +209,11 @@
               <img src="img/photo4.jpg" alt="Sixth slide" data-title="photo4" data-medium="Acrylic on canvas" data-date="2025">
             </div>
           </div> -->
-          <div class="carousel-item">
+          <!-- <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/photo8.jpg" alt="They Said No Dancing" data-title="They Said No Dancing" data-medium="after/time Collective" data-date="2024" data-status="">
             </div>
-          </div>
+          </div> -->
           <!-- <div class="carousel-item">
             <div class="d-flex justify-content-center">
               <img src="img/photo5.jpg" alt="Fourteenth slide" data-title="photo5" data-medium="Acrylic on canvas" data-date="2023">
@@ -247,7 +247,6 @@
 
         var title = $img.attr('data-title');
         var date = $img.attr('data-date');
-        var medium = $img.attr('data-medium');
         var dimensions = $img.attr('data-dimensions');
         var status = $img.attr('data-status');
         var statusUrl = $img.attr('data-status-url');
@@ -259,8 +258,8 @@
         if (date) parts.push(date);
         if (parts.length > 0) line1 = parts.join(', ');
 
-        // Line 2: medium (show only if provided)
-        var line2 = medium || '';
+        // Line 2: no longer showing medium
+        var line2 = '';
 
         // Line 3: dimensions (show only if provided)
         var line3 = dimensions || '';
